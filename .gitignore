@@ -1,0 +1,19 @@
+# 编译产物
+*.exe
+*.o
+*.obj
+*.out
+
+# Python
+__pycache__/
+*.pyc
+
+# MATLAB
+*.asv
+*.m~
+slprj/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
